@@ -58,6 +58,7 @@ The basic sketches are available within the `examples` folder of this repository
 - [Morphogenesis Resources](https://awesomeopensource.com/project/jasonwebb/morphogenesis-resources) by Jason Webb
 - [Designing Programs](https://designingprograms.bitbucket.io/index.html) by Mark Webster
 - [Artificial Intelligence and Problems in Generative Art Theory](https://www.researchgate.net/publication/334643022_Artificial_Intelligence_and_Problems_in_Generative_Art_Theory) by Philip Galanter
+- [Generative Gestaltung](http://www.generative-gestaltung.de/2/) - sketches from the book and their associated code
 
 ### visual language & art
 - [Procedural Drawing](https://medium.com/@_stc/procedural-drawing-fb18aab70268)
@@ -67,13 +68,16 @@ The basic sketches are available within the `examples` folder of this repository
 - [Color Arrangement](https://tylerxhobbs.com/essays/2021/color-arrangement-in-generative-art) by Tyler Hobbs
 - [Generative Art Systems](https://www.fxhash.xyz/article/generative-art-systems-an-epistemological-approach)
 - [Tender Art](https://tender.art/)
+- [Net-Art](https://net-art.org/index%2ephp/)
 
-### web3 & cryptoart communities 
-- [After the Creator Economy](https://collect.metalabel.xyz/files/After-The-Creator-Economy.pdf) by Metalabel
-- [Crypto Art Reading List](https://github.com/crcdng/nft-reading-list/blob/main/reading.md) by Michael Straeubig
-- [Tezos Art Communities](https://www.fxhash.xyz/article/tezos-art-communities)
-- [Radical Friends](https://ruthcatlow.net/?works=radical-friends-decentralised-autonomous-organisations-and-the-arts) by Ruth Catlow and Penny Rafferty
-- [Right Click Save](https://www.rightclicksave.com/) by ClubNFT
+### generative / algorithmic art communities 
+- [Le Random](https://www.lerandom.art/) - a Digital Generative Art Institution
+- [Creative Applications Network](https://www.creativeapplications.net/) - inventive projects across art, design, code, architecture, and physical computing.
+- [DAM](https://dam.org/) - Digital Art Museum
+- [Artblocks](https://www.artblocks.io/) - Generative Art on the Blockchain
+- [Generative Artists Club](https://www.genartclub.com/)
+- [Right Click Save](https://www.rightclicksave.com/) - Digital Art Magazine
+- [Awesome Generative Art](https://github.com/camilleroux/awesome-generative-art) collected by Camille Roux
 
 
 
