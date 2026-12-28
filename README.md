@@ -61,12 +61,11 @@ The basic sketches are available within the `examples` folder of this repository
 - [Generative Gestaltung](http://www.generative-gestaltung.de/2/) - sketches from the book and their associated code
 
 ### visual language & art
-- [Procedural Drawing](https://medium.com/@_stc/procedural-drawing-fb18aab70268) - notes on some precoursors of algorithmic art 
+- [Procedural Drawing](https://medium.com/@_stc/procedural-drawing-fb18aab70268) - algorithmic art without computers 
 - [Pedagogical Sketchbook](https://www.bauhaus-bookshelf.org/bauhaus_book_2_paul_klee_pedagogical_sketchbook_pdf_download.html) by Paul Klee
 - [Early Computer Art](https://www.amygoodchild.com/blog/computer-art-50s-and-60s) by Amy GoodChild
 - [Long-form Generative Art](https://mirror.xyz/buffets.eth/33Qj-lYWwBTkxo1K5lJJ1MHgeZmc-i0jXoCAdzyEFZU) by Eugene Ang
 - [Color Arrangement](https://tylerxhobbs.com/essays/2021/color-arrangement-in-generative-art) by Tyler Hobbs
-- [Tender Art](https://tender.art/)
 - [Net-Art](https://net-art.org/index%2ephp/)
 
 ### generative / algorithmic art communities 
@@ -77,6 +76,7 @@ The basic sketches are available within the `examples` folder of this repository
 - [Generative Artists Club](https://www.genartclub.com/)
 - [Right Click Save](https://www.rightclicksave.com/) - Digital Art Magazine
 - [Awesome Generative Art](https://github.com/camilleroux/awesome-generative-art) collected by Camille Roux
+- [Algorithmic Patterns](https://algorithmicpattern.org/) - creative exploration of algorithms in the creative process
 
 
 
